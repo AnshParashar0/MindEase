@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindEase | Anonymous Support</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">MindEase</div>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="assessment.html">Self-Assessment</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="support.html" class="active">Anonymous Support</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-panel">
+        <p class="eyebrow">Anonymous Journal</p>
+        <h1 class="section-title">Share Without Revealing Yourself</h1>
+        <p>
+          Use this space to unload your thoughts without signing in or sharing personal
+          details. Writing about stress has been proven to reduce cortisol levels and improve
+          problem-solving clarity.
+        </p>
+      </section>
+
+      <section class="form-card">
+        <h2>Your Anonymous Note</h2>
+        <form id="supportForm">
+          <label for="anonymousMessage" class="sr-hidden">Your message</label>
+          <textarea
+            id="anonymousMessage"
+            name="message"
+            placeholder="Type what’s on your mind..."
+            required
+          ></textarea>
+          <button type="submit" class="btn">Send Privately</button>
+          <p class="privacy-note">
+            We do not collect emails, IP addresses, or names. Notes stay on this device for the demo
+            and are cleared when you refresh.
+          </p>
+          <p id="supportSuccess" class="success-note" role="status">
+            ✅ Your note is saved locally. Consider sharing insights with a counselor you trust.
+          </p>
+        </form>
+      </section>
+
+      <section class="section-panel">
+        <h2>How this Helps</h2>
+        <ul>
+          <li>Externalizes worries so they don’t loop endlessly.</li>
+          <li>Creates a safe start before reaching professional help.</li>
+          <li>Encourages action: reread your note and pick one next step.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 MindEase | Anonymous support with radical privacy.</p>
+    </footer>
+  </body>
+</html>

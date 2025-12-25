@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindEase | Stress Self-Assessment</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">MindEase</div>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="assessment.html" class="active">Self-Assessment</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="support.html">Anonymous Support</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-panel">
+        <p class="eyebrow">Check-in</p>
+        <h1 class="section-title">Stress Self-Assessment</h1>
+        <p>
+          Answer the quick questions below to understand your current stress level.
+          This is not a medical diagnosis, but it can help you decide if you should reach
+          out for extra support today.
+        </p>
+      </section>
+
+      <section class="section-panel">
+        <form id="assessmentForm" class="assessment-form">
+          <!-- Each fieldset captures a stress indicator -->
+          <fieldset>
+            <legend>1. How often do you feel overwhelmed by coursework?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q1" value="0" required /> Rarely</label>
+              <label><input type="radio" name="q1" value="1" /> Sometimes</label>
+              <label><input type="radio" name="q1" value="2" /> Almost daily</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. How is your current sleep quality?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q2" value="0" required /> Restful</label>
+              <label><input type="radio" name="q2" value="1" /> Light / disrupted</label>
+              <label><input type="radio" name="q2" value="2" /> Hardly sleeping</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. How often do you experience headaches or muscle tension?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q3" value="0" required /> Almost never</label>
+              <label><input type="radio" name="q3" value="1" /> A few times a week</label>
+              <label><input type="radio" name="q3" value="2" /> Daily</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. Do you find it difficult to concentrate on tasks?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q4" value="0" required /> No</label>
+              <label><input type="radio" name="q4" value="1" /> A little</label>
+              <label><input type="radio" name="q4" value="2" /> Very often</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>5. How supported do you feel by friends or mentors?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q5" value="0" required /> Strongly supported</label>
+              <label><input type="radio" name="q5" value="1" /> Some support</label>
+              <label><input type="radio" name="q5" value="2" /> Feel alone</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>6. How often do you skip meals or exercise due to work?</legend>
+            <div class="option-list">
+              <label><input type="radio" name="q6" value="0" required /> Almost never</label>
+              <label><input type="radio" name="q6" value="1" /> Occasionally</label>
+              <label><input type="radio" name="q6" value="2" /> Frequently</label>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn">Calculate Stress Level</button>
+          <div id="assessmentResult" class="result-banner" role="status"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 MindEase | Self-awareness is the first step to balance.</p>
+    </footer>
+  </body>
+</html>
