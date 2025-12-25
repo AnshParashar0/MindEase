@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .Box{
+
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            padding: 10px;
+          
+            background-color: blueviolet;
+        }
+        #box1{
+            background-color: aqua;
+            position: static;
+        }
+        #box2{
+            background-color: greenyellow;
+            position: relative;
+            top: 10px;
+            left: 20vw;
+            
+        }
+        #box3{
+            background-color: aquamarine;
+            position: absolute;
+            /* when you give absolute wo aek level bhr ajjata hai*/
+            top: 140px;
+            left: 40vw;
+        }
+        #box4{
+            position: fixed; /*  this box doesnt  move when you scroll*/
+            top: 45vh;
+            left: 45vw;
+        }
+
+       
+    </style>
+</head>
+<body>
+        <div id="box1" class="Box">
+            box1
+        </div>
+        <div id="box2" class="Box">
+            box2
+        </div>
+        <div id="box3" class="Box">
+            box3
+        </div>
+        <div id="box4" class="Box"> box4</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        <div class="Box"> box</div>
+        
+
+</body>
+</html>

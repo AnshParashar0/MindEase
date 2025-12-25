@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+    #box1{
+            height: 120px;
+            width: 100px;
+            background-color: aquamarine;      /* default padding is  alwways zero*/
+            text-transform: uppercase;
+            box-sizing: border-box;    /* here your whole box  includiing padding is covered in given hight and width,so here text size chnages acc to your padding given*/
+            text-align: center;
+            padding: 10px;
+        }
+        button{
+    padding: 10px 15px;
+    margin: 100px;
+    border-radius: 50%;   /* Makes the button round */
+    border: 2px dotted red;
+    width: 60px;          /* Set width */
+    height: 60px;         /* Set height equal to width */
+    text-align: center;
+
+        }
+        #box2{
+            height: 120px;
+            width: 100px;
+            background-color:palevioletred;
+            text-transform: uppercase;
+            box-sizing: content-box;   /* but here h and w is only assigned only for content  padding comes after it */
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">
+        box1
+    </div>
+    <button>click me</button>
+    <div id="box2">
+        box2
+    </div>
+</body>
+</html>

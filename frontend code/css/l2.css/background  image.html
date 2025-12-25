@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background image</title>
+    <style>
+     #box1{ 
+        background-color: aquamarine;
+        height: 500px;
+        width: 500px;
+        background-image:url(canva.jpg);
+        background-repeat: no-repeat;
+        background-size: contain;/* due  to this contain image is shown complete*/
+        background-position: bottom;/* if box is large  and you have to set possition of image acoordingly to the box then use this  proprty*/
+    }
+    .box2{
+        background-color: aqua;
+        height: 100px;width: 100px;
+        visibility: hidden;/*go to inspect ot see visibility*/
+    
+    }
+       
+    </style>
+</head>
+<body>
+    <div id="box1"></div>
+    <div class="box2">hlo</div>
+</body>
+</html>

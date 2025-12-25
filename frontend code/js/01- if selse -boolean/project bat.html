@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <title>bat ball stump game</title>
+ <style>
+  body {
+    text-align: center;
+  }
+  button {
+    margin: 0 30px;
+    padding: 10px 20px;
+    border-radius: 20px;
+  }
+   /* #bat{
+    background-color: rgb(169, 169, 55);
+  }
+  #ball{
+    background-color: rgb(215, 85, 85);
+  }
+  #stump {
+    background-color: rgb(84, 84, 192);
+  } */
+
+ </style>
+</head>
+<body>
+  
+
+  <h1> Bat Ball Stump __ GAME</h1>
+  <button id="bat" onclick="
+  let randomVariable = Math.random() * 3
+  let computerChoice;
+  if( randomVariable > 0 && randomVariable <=1) {
+    computerChoice = 'Bat';
+    // console.log(computerchoie is bat);
+  }
+  else if ( randomVariable > 1 && randomVariable <= 2) {
+    computerChoice = 'Ball';
+  }
+  else {
+    computerChoice = 'Stump';
+  }
+
+
+  let resultMsg;
+  if ( computerChoice === 'Ball') {
+    resultMsg =  'user  won';
+  }
+  else if ( computerChoice === 'Stump') {
+    resultMsg =  'user loose';
+  }
+  else {
+    resultMsg = 'tie';
+  }
+
+  alert(`you have chosen Bat. computerChoice  is ${computerChoice} and  result is ${resultMsg}`  );
+  "> BAT </button>
+  
+  
+
+  <button id="ball" onclick="
+  let randomVariable = Math.random() * 3
+  let computerChoice;
+  if( randomVariable > 0 && randomVariable <=1) {
+    computerChoice = 'Bat';
+    // console.log(computerchoie is bat);
+  }
+  else if ( randomVariable > 1 && randomVariable <= 2) {
+    computerChoice = 'Ball';
+  }
+  else {
+    computerChoice = 'Stump';
+  }
+
+
+  let resultMsg;
+  if ( computerChoice === 'Stump') {
+    resultMsg =  'user  won';
+  }
+  else if ( computerChoice === 'Bat') {
+    resultMsg =  'user loose';
+  }
+  else {
+    resultMsg = 'tie';
+  }
+
+  alert(`you have chosen Ball. computerChoice  is ${computerChoice} and  result is ${resultMsg}`  );
+  "> BALL</button>
+
+
+
+  <button id="stump" onclick="
+  
+  let randomVariable = Math.random() * 3
+  let computerChoice;
+  if( randomVariable > 0 && randomVariable <=1) {
+    computerChoice = 'Bat';
+    // console.log(computerchoie is bat);
+  }
+  else if ( randomVariable > 1 && randomVariable <= 2) {
+    computerChoice = 'Ball';
+  }
+  else {
+    computerChoice = 'Stump';
+  }
+
+
+  let resultMsg;
+  if ( computerChoice === 'Bat') {
+    resultMsg =  'user  won';
+  }
+  else if ( computerChoice === 'Ball') {
+    resultMsg =  'user loose';
+  }
+  else {
+    resultMsg = 'tie';
+  }
+
+  alert(`you have chosen: Stump. computerChoice  is: ${computerChoice} and  result is: ${resultMsg}`  );
+  "> STUMP</button>
+
+  
+ 
+  
+
+  <!--
+    // var currentDisplay = '';                                           // if you want to  use  let you, like prashant sir,  you  need to apply ,that declarationn of variable using let, to  every onclick tag
+    // document.querySelector('#display').value = currentDisplay;
+    
+    // function playGame(playerChoice) {
+    //   var randomNumber = Math.random() * 3;
+    //   var computerChoice;
+      
+    //   if (randomNumber < 1) {
+    //     computerChoice = 'bat';
+    //   } else if (randomNumber < 2) {
+    //     computerChoice = 'ball';
+    //   } else {
+    //     computerChoice = 'stump';
+    //   }
+      
+    //   currentDisplay = 'You chose ' + playerChoice + ', Computer chose ' + computerChoice + ' , ';
+      
+    //   if (playerChoice === computerChoice) {
+    //     currentDisplay += 'Match draw!';
+    //   } else if (
+    //     (playerChoice === 'bat' && computerChoice === 'ball') ||
+    //     (playerChoice === 'ball' && computerChoice === 'stump') ||  // we use this || as (or) because we single stmt for diifernt conditions so  taht  if any  correct, stmt executs
+    //     (playerChoice === 'stump' && computerChoice === 'bat')
+    //   ) {
+    //     currentDisplay += 'You won!';
+    //   } else {
+    //     currentDisplay += 'You lose!';
+    //   }
+      
+    //   document.querySelector('#display').value = currentDisplay;
+    // }
+-->
+  
+  
+</body>
+</html>

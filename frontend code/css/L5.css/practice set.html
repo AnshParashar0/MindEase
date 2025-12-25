@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>
+        practice set
+    </title>
+    <style>
+     *{
+        margin: 0%;
+        padding: 0%;
+     }
+     nav{
+        padding: 5px;
+     }
+
+     nav a{
+            text-decoration: none;
+            margin:60px;
+            padding:5px;
+
+        }
+        header{
+            background-color: antiquewhite;
+            height: 30px;
+        }
+        .block{
+            height: 100px;
+            width: 100px;
+            display: inline-block;
+            background-color:yellowgreen;
+            margin: 5px;
+        }
+        #container{
+            border: 3px solid black;
+           
+        }
+        #fixed{
+            height: 100px;
+            width: 100px;
+            position: fixed;
+            top: 40vh;
+            right: 1vw;
+            background-color: orange;
+            
+
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: purple;
+            margin: 20px;
+            border: 6px solid blue;
+            border-radius: 50px;
+            text-align:center;
+            
+            
+        }
+        #box5{
+            position: absolute;
+            z-index: 1;
+            
+        }
+        #box6{
+            position: relative;
+            top: -106px;
+            left: 70px;
+            background-color: aquamarine;
+            z-index: 2;
+        }
+        footer{
+            font-size: large;
+            font-style: italic;
+            
+        }
+        #flex{
+            display: flex;
+            height: 500px;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">books</a>
+            <a href="#">uniform</a>
+            <a href="#">stationary</a>
+            <a href="#">sports</a>
+            
+        </nav>
+    </header>
+    <main>
+        <div id="container">
+        <div class="block" id="box1">box1</div>
+        <div class="block" id="box2">box2</div>
+        <div class="block" id="box3">box3</div>
+        </div>
+        <div id="fixed">Fixed</div>
+        <div id="flex">
+        <div class="box">box</div>
+        <div class="box">box</div>
+        <div class="box">box</div>
+        <div class="box">box</div>
+        <div class="box" id="box5">box5</div>
+        <div class="box" id="box6">box6</div>
+        </div>
+    </main>
+    <footer>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Incidunt architecto alias quam veritatis, dicta impedit suscipit nemo corrupti autem saepe? Impedit quia incidunt dignissimos? Odit corrupti eligendi eius voluptate atque.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus saepe consectetur nam, iste atque ut voluptas et nihil incidunt maiores eligendi voluptatem aspernatur expedita recusandae ipsam dolor ratione quisquam odit explicabo magni reprehenderit laudantium, corporis accusamus! Laboriosam saepe iure id cupiditate praesentium asperiores necessitatibus, rerum vitae dignissimos adipisci atque, dolorum ipsum reprehenderit mollitia nihil assumenda quo aliquid in officiis nesciunt ab culpa iusto nam? Velit et blanditiis nesciunt, vel iusto in asperiores aut. Tempore sapiente et in repudiandae quos eligendi.
+    </footer>
+</body>
+</html>

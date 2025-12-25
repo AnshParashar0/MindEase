@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bat Ball Stump Game</title>
+  <style>
+    body {
+      text-align: center;
+    }
+    button {
+      margin: 0 30px;
+      padding: 10px 20px;
+      border-radius: 20px;
+    }
+    /* 
+    #bat {
+      background-color: rgb(169, 169, 55);
+    }
+    #ball {
+      background-color: rgb(215, 85, 85);
+    }
+    #stump {
+      background-color: rgb(84, 84, 192);
+    }
+    */
+  </style>
+</head>
+<body>
+  <h1>Bat Ball Stump __ GAME</h1>
+  <button onclick="showResult('bat')"> bat</button>
+  <button onclick="showResult('ball')"> ball</button>
+  <button onclick="showResult('stump')"> stump</button>
+  
+
+  <script>
+    function showResult(playerChoice){
+      let randomNumber = Math.random()*3; // yaad rakh bhai Math.randomm me M capital hoga
+      let computerChoice;
+      if(randomNumber<=1) {
+        computerChoice = 'bat';
+      }
+      else if(randomNumber<=2) {
+        computerChoice = 'ball';
+      }
+      else{
+        computerChoice = 'stump';
+      }
+      let result;
+      if ( playerChoice === computerChoice) {
+        result = 'match tie';
+      }
+      else if ( playerChoice === 'bat'&&computerChoice ==='ball' ||
+                playerChoice ==='ball'&& computerChoice ==='stump' ||
+                playerChoice ==='stump'&& computerChoice ==='bat'
+              ) {
+                result ='you won';
+              }
+      else {
+        result = ' you  loose'
+      } 
+      alert('you chose ' + playerChoice + ' computer chose ' + computerChoice + ' ' + result);       
+    }
+  </script>
+      
+</body>
+</html>

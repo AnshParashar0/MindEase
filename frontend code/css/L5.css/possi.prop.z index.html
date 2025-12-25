@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        .Box{
+
+            height: 100px;
+            position: relative;
+            width: 100px;
+            margin: 10px;
+            padding: 10px;
+          
+            background-color: blueviolet;
+        }
+           #box1{
+            background-color: aqua;
+            top: 10px;
+            left: 50px;
+            z-index: 2; /* z index only not workf for static or default possition*/
+            /* so if you remove possition relative from class box then z index  , top , left property does not work*/
+        }
+        #box2{
+            background-color: greenyellow;
+            z-index: 1;
+            position: absolute;
+            top: 60px;
+            left: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1" class="Box">
+            box1
+        </div>
+        <div id="box2" class="Box">
+            box2
+        </div>
+</body>
+</html>

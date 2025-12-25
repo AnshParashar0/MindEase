@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>pseudo classs</title>
+    <style>
+        #btn{
+            background-color: orchid;
+            border-radius: 50%;
+            position: relative;
+            top: 45vh;
+            left: 50%;
+            height: 40px;
+            width: 100px;
+
+            transition-property: all;
+            transition-delay: 0s;
+            transition-timing-function: ease-in-out;
+            transition-duration: 0.5s;
+            
+        }
+        #btn:hover{
+            background-color:rgb(228, 171, 226);
+            scale: 1.05;
+        }
+        #btn:active{
+            background-color: rgb(219, 129, 216);
+            rotate: 360deg;
+            
+        }
+    </style>
+</head>
+<body>
+    <button id="btn">click me</button>
+</body>
+</html>
